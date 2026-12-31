@@ -1,1 +1,21 @@
-# General-Variable-System-Release
+# 通用变量系统
+
+SillyTavern 酒馆助手脚本，基于 [MVU 变量框架](https://github.com/MagicalAstrogy/MagVarUpdate)。让聊天记得住时间、地点、人物、关系、物品、金钱与约定，并在侧边面板里显示。
+
+这里只存放成品。
+
+## 安装
+1. 在酒馆里装好 [酒馆助手](https://github.com/N0VI028/JS-Slash-Runner) 和 MVU。
+2. 下载 [`通用变量系统-启动器.json`](通用变量系统-启动器.json)，在酒馆助手的脚本库里导入并开启。
+3. 刷新酒馆网页。首次打开时会下载成品，需要几秒。
+
+以后刷新网页就会自动换上最新版本，不需要再次导入。版本、更新内容、退回上一版本和自动更新的开关，都在面板的 `设置 › 更新`。
+
+## 文件
+| 文件 | 内容 |
+|---|---|
+| `通用变量系统-启动器.json` | 唯一需要导入的文件 |
+| `latest.json` | 最新版本的编号、校验值与更新内容 |
+| `versions/` | 各版本的成品，由启动器取用，不需要手动下载 |
+
+图标取自 [Lucide](https://lucide.dev)（ISC License），许可原文保留在成品中。
